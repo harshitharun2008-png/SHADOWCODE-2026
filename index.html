@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="TasteVille — Warm, freshly prepared regional and classic dishes crafted with quality ingredients. Explore our menu and share your dining feedback."
+  />
+  <title>TasteVille — Good Food, Great Moments</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Source+Sans+3:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="TasteVille Home">
+        <span class="brand-mark" aria-hidden="true">TV</span>
+        <span class="brand-name">TasteVille</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#menu" class="nav-link">Our Menu</a></li>
+          <li><a href="#about" class="nav-link">About Us</a></li>
+          <li><a href="#feedback" class="nav-link">Feedback</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="home" aria-labelledby="hero-heading">
+      <div class="hero-media" aria-hidden="true">
+        <img
+          src="images/hero-dining.jpg"
+          alt=""
+          class="hero-bg-img"
+        />
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-content">
+        <p class="hero-eyebrow">Indiranagar, Bengaluru · Est. 2019</p>
+        <h1 id="hero-heading" class="hero-title">Good Food, Great Moments.</h1>
+        <p class="hero-description">
+          Welcome to TasteVille — a neighbourhood kitchen serving freshly ground Indian favourites,
+          wood-fired classics, and comforting desserts made from honest, seasonal ingredients.
+        </p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-primary" id="explore-menu-btn">Explore Our Menu</a>
+          <a href="#feedback" class="btn btn-secondary">Share Feedback</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Food Menu Section -->
+    <section class="section menu-section" id="menu" aria-labelledby="menu-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Fresh From Our Kitchen</p>
+          <h2 id="menu-heading" class="section-title">Our Menu</h2>
+          <p class="section-subtitle">
+            Every dish is prepared to order using whole spices, house-made sauces, and locally sourced produce.
+          </p>
+        </div>
+
+        <!-- Category Filter Controls -->
+        <div class="menu-filters" role="group" aria-label="Filter menu by category">
+          <button type="button" class="filter-btn active" data-category="all" aria-pressed="true">
+            All Dishes (12)
+          </button>
+          <button type="button" class="filter-btn" data-category="Starters" aria-pressed="false">
+            Starters
+          </button>
+          <button type="button" class="filter-btn" data-category="Main Course" aria-pressed="false">
+            Main Course
+          </button>
+          <button type="button" class="filter-btn" data-category="Pizza & Burgers" aria-pressed="false">
+            Pizza &amp; Burgers
+          </button>
+          <button type="button" class="filter-btn" data-category="Desserts" aria-pressed="false">
+            Desserts
+          </button>
+          <button type="button" class="filter-btn" data-category="Beverages" aria-pressed="false">
+            Beverages
+          </button>
+        </div>
+
+        <!-- Actual HTML Table for Menu -->
+        <div class="table-wrapper">
+          <table class="menu-table" id="menu-table">
+            <caption class="sr-only">
+              TasteVille Restaurant Food Menu with Dish Image, Name, Category, Description, Price in Indian Rupees, and Availability
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col" class="col-image">Food Image</th>
+                <th scope="col" class="col-name">Food Name</th>
+                <th scope="col" class="col-category">Category</th>
+                <th scope="col" class="col-desc">Description</th>
+                <th scope="col" class="col-price">Price</th>
+                <th scope="col" class="col-status">Availability</th>
+              </tr>
+            </thead>
+            <tbody>
+              <!-- Starters -->
+              <tr data-category="Starters">
+                <td data-label="Food Image" class="cell-image">
+                  <img
+                    src="images/paneer-tikka.jpg"
+                    alt="Charred Paneer Tikka served with mint chutney and onion rings"
+                    class="menu-thumb"
+                    width="84"
+                    height="84"
+                    loading="lazy"
+                  />
+                </td>
+                <td data-label="Food Name" class="cell-name">Paneer Tikka</td>
+                <td data-label="Category" class="cell-category">
+                  <span class="category-tag">Starters</span>
+                </td>
+                <td data-label="Description" class="cell-desc">
+                  Tandoor-charred cottage cheese cubes marinated in spiced hung curd and roasted bell peppers, served with mint-coriander chutney.
+                </td>
+                <td data-label="Price" class="cell-price">₹220</td>
+                <td data-label="Availability" class="cell-status">
+                  <span class="status-badge status-available">Available</span>
+                </td>
+              </tr>
+
+              <tr data-category="Starters">
+                <td data-label="Food Image" class="cell-image">
+                  <img
+                    src="images/crispy-corn.jpg"
+                    alt="Golden Crispy Corn and Pepper in a ceramic bowl"
+                    class="menu-thumb"
+                    width="84"
+                    height="84"
+                    loading="lazy"
+                  />
+                </td>
+                <td data-label="Food Name" class="cell-name">Crispy Corn &amp; Pepper</td>
+                <td data-label="Category" class="cell-category">
+                  <span class="category-tag">Starters</span>
+                </td>
+                <td data-label="Description" class="cell-desc">
+                  Crisp golden sweet corn kernels tossed with cracked Tellicherry black pepper, finely diced bell peppers, and spring onions.
+                </td>
+                <td data-label="Price" class="cell-price">₹170</td>
+                <td data-label="Availability" class="cell-status">
+                  <span class="status-badge status-available">Available</span>
+                </td>
+              </tr>
+
+              <!-- Main Course -->
+              <tr data-category="Main Course">
+                <td data-label="Food Image" class="cell-image">
+                  <img
+                    src="images/veg-biryani.jpg"
+                    alt="Fragrant Veg Biryani in a clay handi with raita"
+                    class="menu-thumb"
+                    width="84"
+                    height="84"
+                    loading="lazy"
+                  />
+                </td>
+                <td data-label="Food Name" class="cell-name">Veg Biryani</td>
+                <td data-label="Category" class="cell-category">
+                  <span class="category-tag">Main Course</span>
+                </td>
+                <td data-label="Description" class="cell-desc">
+                  Long-grain basmati rice slow-cooked in a sealed clay handi with seasonal vegetables, saffron, fried onions, and cool cucumber raita.
+                </td>
+                <td data-label="Price" class="cell-price">₹180</td>
+                <td data-label="Availability" class="cell-status">
+                  <span class="status-badge status-available">Available</span>
+                </td>
+              </tr>
+
+              <tr data-category="Main Course">
+                <td data-label="Food Image" class="cell-image">
+                  <img
+                    src="images/chicken-fried-rice.jpg"
+                    alt="Steaming bowl of wok-tossed Chicken Fried Rice"
+                    class="menu-thumb"
+                    width="84"
+                    height="84"
+                    loading="lazy"
+                  />
+                </td>
+                <td data-label="Food Name" class="cell-name">Chicken Fried Rice</td>
+                <td data-label="Category" class="cell-category">
+                  <span class="category-tag">Main Course</span>
+                </td>
+                <td data-label="Description" class="cell-desc">
+                  Wok-tossed rice with tender seared chicken, garden peas, crunchy carrots, scallions, and a light touch of toasted sesame oil.
+                </td>
+                <td data-label="Price" class="cell-price">₹200</td>
+                <td data-label="Availability" class="cell-status">
+                  <span class="status-badge status-available">Available</span>
+                </td>
+              </tr>
+
+              <tr data-category="Main Course">
+                <td data-label="Food Image" class="cell-image">
+                  <img
+                    src="images/butter-chicken.jpg"
+                    alt="Creamy Butter Chicken curry served with blistered garlic naan"
+                    class="menu-thumb"
+                    width="84"
+                    height="84"
+                    loading="lazy"
+                  />
+                </td>
+                <td data-label="Food Name" class="cell-name">Butter Chicken &amp; Naan</td>
+                <td data-label="Category" class="cell-category">
+                  <span class="category-tag">Main Course</span>
+                </td>
+                <td data-label="Description" class="cell-desc">
+                  Tandoor-roasted chicken simmered in a velvety heirloom tomato and fenugreek butter gravy, paired with warm garlic naan.
+                </td>
+                <td data-label="Price" class="cell-price">₹290</td>
+                <td data-label="Availability" class="cell-status">
+                  <span class="status-badge status-available">Available</span>
+                </td>
+              </tr>
+
+              <!-- Pizza & Burgers -->
+              <tr data-category="Pizza & Burgers">
+                <td data-label="Food Image" class="cell-image">
+                  <img
+                    src="images/margherita-pizza.jpg"
+                    alt="Wood-fired Margherita Pizza with fresh mozzarella and basil"
+                    class="menu-thumb"
+                    width="84"
+                    height="84"
+                    loading="lazy"
+                  />
+                </td>
+                <td data-label="Food Name" class="cell-name">Margherita Pizza</td>
+                <td data-label="Category" class="cell-category">
+                  <span class="category-tag">Pizza &amp; Burgers</span>
+                </td>
+                <td data-label="Description" class="cell-desc">
+                  Hand-stretched 48-hour fermented dough baked crisp with crushed tomato sauce, fresh buffalo mozzarella, and sweet basil leaves.
+                </td>
+                <td data-label="Price" class="cell-price">₹250</td>
+                <td data-label="Availability" class="cell-status">
+                  <span class="status-badge status-available">Available</span>
+                </td>
+              </tr>
+
+              <tr data-category="Pizza & Burgers">
+                <td data-label="Food Image" class="cell-image">
+                  <img
+                    src="images/classic-veg-burger.jpg"
+                    alt="Classic Veg Burger with melted cheddar on a brioche bun"
+                    class="menu-thumb"
+                    width="84"
+                    height="84"
+                    loading="lazy"
+                  />
+                </td>
+                <td data-label="Food Name" class="cell-name">Classic Veg Burger</td>
+                <td data-label="Category" class="cell-category">
+                  <span class="category-tag">Pizza &amp; Burgers</span>
+                </td>
+                <td data-label="Description" class="cell-desc">
+                  Crisp herb-and-root vegetable patty topped with melted cheddar, garden lettuce, ripe tomato, and house mustard relish on toasted brioche.
+                </td>
+                <td data-label="Price" class="cell-price">₹150</td>
+                <td data-label="Availability" class="cell-status">
+                  <span class="status-badge status-available">Available</span>
+                </td>
+              </tr>
+
+              <tr data-category="Pizza & Burgers">
+                <td data-label="Food Image" class="cell-image">
+                  <img
+                    src="images/peri-peri-burger.jpg"
+                    alt="Grilled Peri-Peri Chicken Burger with slaw on sesame bun"
+                    class="menu-thumb"
+                    width="84"
+                    height="84"
+                    loading="lazy"
+                  />
+                </td>
+                <td data-label="Food Name" class="cell-name">Peri-Peri Chicken Burger</td>
+                <td data-label="Category" class="cell-category">
+                  <span class="category-tag">Pizza &amp; Burgers</span>
+                </td>
+                <td data-label="Description" class="cell-desc">
+                  Flame-grilled chicken breast glazed in house smoky peri-peri sauce with crisp cabbage slaw and garlic aioli in a sesame bun.
+                </td>
+                <td data-label="Price" class="cell-price">₹210</td>
+                <td data-label="Availability" class="cell-status">
+                  <span class="status-badge status-limited">Limited Today</span>
+                </td>
+              </tr>
+
+              <!-- Desserts -->
+              <tr data-category="Desserts">
+                <td data-label="Food Image" class="cell-image">
+                  <img
+                    src="images/chocolate-brownie.jpg"
+                    alt="Warm dark Chocolate Brownie with vanilla bean cream"
+                    class="menu-thumb"
+                    width="84"
+                    height="84"
+                    loading="lazy"
+                  />
+                </td>
+                <td data-label="Food Name" class="cell-name">Chocolate Brownie</td>
+                <td data-label="Category" class="cell-category">
+                  <span class="category-tag">Desserts</span>
+                </td>
+                <td data-label="Description" class="cell-desc">
+                  Warm 70% dark-chocolate fudge brownie baked with a crackled top, dusted with cocoa and served alongside vanilla bean cream.
+                </td>
+                <td data-label="Price" class="cell-price">₹120</td>
+                <td data-label="Availability" class="cell-status">
+                  <span class="status-badge status-available">Available</span>
+                </td>
+              </tr>
+
+              <tr data-category="Desserts">
+                <td data-label="Food Image" class="cell-image">
+                  <img
+                    src="images/gulab-jamun.jpg"
+                    alt="Warm Gulab Jamun garnished with slivered pistachios"
+                    class="menu-thumb"
+                    width="84"
+                    height="84"
+                    loading="lazy"
+                  />
+                </td>
+                <td data-label="Food Name" class="cell-name">Gulab Jamun</td>
+                <td data-label="Category" class="cell-category">
+                  <span class="category-tag">Desserts</span>
+                </td>
+                <td data-label="Description" class="cell-desc">
+                  Soft, golden khoya dumplings gently poached in warm green-cardamom and rosewater syrup, finished with crushed pistachios.
+                </td>
+                <td data-label="Price" class="cell-price">₹110</td>
+                <td data-label="Availability" class="cell-status">
+                  <span class="status-badge status-available">Available</span>
+                </td>
+              </tr>
+
+              <!-- Beverages -->
+              <tr data-category="Beverages">
+                <td data-label="Food Image" class="cell-image">
+                  <img
+                    src="images/fresh-lime-soda.jpg"
+                    alt="Chilled Fresh Lime Soda with lime slices and mint leaves"
+                    class="menu-thumb"
+                    width="84"
+                    height="84"
+                    loading="lazy"
+                  />
+                </td>
+                <td data-label="Food Name" class="cell-name">Fresh Lime Soda</td>
+                <td data-label="Category" class="cell-category">
+                  <span class="category-tag">Beverages</span>
+                </td>
+                <td data-label="Description" class="cell-desc">
+                  Chilled sparkling soda muddled with hand-pressed lime juice, fresh garden mint, and a pinch of roasted cumin salt.
+                </td>
+                <td data-label="Price" class="cell-price">₹80</td>
+                <td data-label="Availability" class="cell-status">
+                  <span class="status-badge status-available">Available</span>
+                </td>
+              </tr>
+
+              <tr data-category="Beverages">
+                <td data-label="Food Image" class="cell-image">
+                  <img
+                    src="images/cold-coffee.jpg"
+                    alt="House Cold Coffee topped with frothy crema"
+                    class="menu-thumb"
+                    width="84"
+                    height="84"
+                    loading="lazy"
+                  />
+                </td>
+                <td data-label="Food Name" class="cell-name">House Cold Coffee</td>
+                <td data-label="Category" class="cell-category">
+                  <span class="category-tag">Beverages</span>
+                </td>
+                <td data-label="Description" class="cell-desc">
+                  Chilled Chikmagalur estate coffee decoction blended with farm-fresh milk, raw cane sugar, and light cocoa crema.
+                </td>
+                <td data-label="Price" class="cell-price">₹130</td>
+                <td data-label="Availability" class="cell-status">
+                  <span class="status-badge status-available">Available</span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section class="section about-section" id="about" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <div class="about-media">
+          <img
+            src="images/about-restaurant.jpg"
+            alt="Warm wooden tables and open kitchen pass inside TasteVille restaurant"
+            class="about-img"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="about-content">
+          <p class="section-kicker">Our Story</p>
+          <h2 id="about-heading" class="section-title">Crafted With Care, Served With Warmth</h2>
+          <p class="about-lead">
+            TasteVille began as a small family-run kitchen with one straightforward promise: serve
+            delicious, comforting food made from quality ingredients and deliver it with genuine,
+            friendly service.
+          </p>
+          <p class="about-text">
+            From roasting whole spices each morning for our tandoor marinades to stretching fresh
+            sourdough crusts and brewing small-batch coffee, nothing on our table is rushed. Whether
+            you stop by for a quick lunch or gather with friends over dinner, we want every visit to
+            feel welcoming and unhurried.
+          </p>
+
+          <dl class="about-highlights">
+            <div class="highlight-item">
+              <dt>Honest Ingredients</dt>
+              <dd>Fresh regional produce, dairy, and whole spices sourced daily.</dd>
+            </div>
+            <div class="highlight-item">
+              <dt>Made to Order</dt>
+              <dd>Every plate is cooked fresh when you place your order.</dd>
+            </div>
+            <div class="highlight-item">
+              <dt>Friendly Service</dt>
+              <dd>Warm hospitality in a relaxed, welcoming dining room.</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Feedback Section -->
+    <section class="section feedback-section" id="feedback" aria-labelledby="feedback-heading">
+      <div class="container feedback-container">
+        <div class="section-header">
+          <p class="section-kicker">We Value Your Table Experience</p>
+          <h2 id="feedback-heading" class="section-title">Customer Feedback</h2>
+          <p class="section-subtitle">
+            Tried one of our dishes recently? Tell us what stood out or how we can make your next visit even better.
+          </p>
+        </div>
+
+        <!-- Feedback Form -->
+        <div class="feedback-form-card">
+          <form id="feedback-form" novalidate>
+            <div class="form-row-two">
+              <div class="form-group">
+                <label for="customer-name" class="form-label">
+                  Customer Name <span class="required-mark" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="customer-name"
+                  name="customerName"
+                  class="form-control"
+                  placeholder="e.g., Ananya Sharma"
+                  autocomplete="name"
+                  aria-describedby="name-error"
+                  required
+                />
+                <p class="error-message" id="name-error" role="alert"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="customer-email" class="form-label">
+                  Email Address <span class="required-mark" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="email"
+                  id="customer-email"
+                  name="customerEmail"
+                  class="form-control"
+                  placeholder="e.g., ananya@example.com"
+                  autocomplete="email"
+                  aria-describedby="email-error"
+                  required
+                />
+                <p class="error-message" id="email-error" role="alert"></p>
+              </div>
+            </div>
+
+            <div class="form-row-two">
+              <div class="form-group">
+                <label for="food-item" class="form-label">
+                  Food Item <span class="required-mark" aria-hidden="true">*</span>
+                </label>
+                <select
+                  id="food-item"
+                  name="foodItem"
+                  class="form-control"
+                  aria-describedby="food-error"
+                  required
+                >
+                  <option value="">-- Select a dish --</option>
+                  <option value="Paneer Tikka">Paneer Tikka (₹220)</option>
+                  <option value="Crispy Corn & Pepper">Crispy Corn &amp; Pepper (₹170)</option>
+                  <option value="Veg Biryani">Veg Biryani (₹180)</option>
+                  <option value="Chicken Fried Rice">Chicken Fried Rice (₹200)</option>
+                  <option value="Butter Chicken & Naan">Butter Chicken &amp; Naan (₹290)</option>
+                  <option value="Margherita Pizza">Margherita Pizza (₹250)</option>
+                  <option value="Classic Veg Burger">Classic Veg Burger (₹150)</option>
+                  <option value="Peri-Peri Chicken Burger">Peri-Peri Chicken Burger (₹210)</option>
+                  <option value="Chocolate Brownie">Chocolate Brownie (₹120)</option>
+                  <option value="Gulab Jamun">Gulab Jamun (₹110)</option>
+                  <option value="Fresh Lime Soda">Fresh Lime Soda (₹80)</option>
+                  <option value="House Cold Coffee">House Cold Coffee (₹130)</option>
+                </select>
+                <p class="error-message" id="food-error" role="alert"></p>
+              </div>
+
+              <div class="form-group">
+                <span class="form-label" id="rating-group-label">
+                  Rating <span class="required-mark" aria-hidden="true">*</span>
+                </span>
+                <div
+                  class="star-rating"
+                  role="radiogroup"
+                  aria-labelledby="rating-group-label"
+                  aria-describedby="rating-error"
+                >
+                  <input type="radio" id="star-5" name="rating" value="5" />
+                  <label for="star-5" title="5 stars — Excellent" aria-label="5 stars">&#9733;</label>
+
+                  <input type="radio" id="star-4" name="rating" value="4" />
+                  <label for="star-4" title="4 stars — Very Good" aria-label="4 stars">&#9733;</label>
+
+                  <input type="radio" id="star-3" name="rating" value="3" />
+                  <label for="star-3" title="3 stars — Good" aria-label="3 stars">&#9733;</label>
+
+                  <input type="radio" id="star-2" name="rating" value="2" />
+                  <label for="star-2" title="2 stars — Fair" aria-label="2 stars">&#9733;</label>
+
+                  <input type="radio" id="star-1" name="rating" value="1" />
+                  <label for="star-1" title="1 star — Poor" aria-label="1 star">&#9733;</label>
+                </div>
+                <p class="rating-hint" id="rating-hint">Select 1 to 5 stars</p>
+                <p class="error-message" id="rating-error" role="alert"></p>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="feedback-message" class="form-label">
+                Feedback Message <span class="required-mark" aria-hidden="true">*</span>
+              </label>
+              <textarea
+                id="feedback-message"
+                name="feedbackMessage"
+                class="form-control form-textarea"
+                rows="4"
+                placeholder="Share what you enjoyed about the dish, flavours, or service (minimum 10 characters)..."
+                aria-describedby="message-error"
+                required
+              ></textarea>
+              <p class="error-message" id="message-error" role="alert"></p>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary" id="submit-feedback-btn">
+                Submit Feedback
+              </button>
+            </div>
+
+            <div class="success-banner" id="form-success" role="status" aria-live="polite" hidden>
+              Thank you! Your feedback has been submitted and posted below.
+            </div>
+          </form>
+        </div>
+
+        <!-- Submitted Feedback Display Area (populated via DOM) -->
+        <div class="submitted-feedback-wrapper" aria-labelledby="recent-feedback-heading">
+          <div class="submitted-header">
+            <h3 id="recent-feedback-heading" class="submitted-title">Submitted Guest Feedback</h3>
+            <span class="feedback-count-badge" id="feedback-count">0 reviews</span>
+          </div>
+
+          <p class="empty-feedback-note" id="empty-feedback-note">
+            No feedback submitted yet. Share your experience above and your review will appear right here.
+          </p>
+
+          <div class="feedback-list" id="feedback-list" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <p class="footer-brand-name">TasteVille</p>
+        <p class="footer-tagline">
+          Good food, honest ingredients, and warm hospitality around every table.
+        </p>
+      </div>
+
+      <div class="footer-info-col">
+        <h2 class="footer-heading">Contact Us</h2>
+        <ul class="footer-list">
+          <li>
+            <span class="footer-label">Email:</span>
+            <a href="mailto:hello@tasteville.in">hello@tasteville.in</a>
+          </li>
+          <li>
+            <span class="footer-label">Phone:</span>
+            <a href="tel:+918041287390">+91 80 4128 7390</a>
+          </li>
+          <li>
+            <span class="footer-label">Address:</span>
+            <span>42, 12th Main Road, Indiranagar, Bengaluru</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer-hours-col">
+        <h2 class="footer-heading">Opening Hours</h2>
+        <ul class="footer-list">
+          <li>Tuesday – Friday: 11:30 AM – 10:30 PM</li>
+          <li>Saturday – Sunday: 11:00 AM – 11:00 PM</li>
+          <li>Monday: Closed for kitchen prep</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 TasteVille Restaurant. All rights reserved.</p>
+        <a href="#top" class="back-to-top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
